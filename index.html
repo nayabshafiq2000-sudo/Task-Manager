@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- main start here -->
+    <main>
+        <!-- nav -->
+        <nav>
+            <div class="left">Task Manager</div>
+            <div class="right"><button id="toggle-modal">Add new Task</button></div>
+        </nav>
+        <!-- board -->
+        <section class="board">
+
+            <div id="todo" class="task-column">
+                <div class="heading">
+                    <div class="left">To Do</div>
+                    <div class="right">Count</div>
+                </div>
+            </div>
+            <div id="progress" class="task-column">
+                <div class="heading">
+                    <div class="left">In Progress</div>
+                    <div class="right">Count</div>
+                </div>
+            </div>
+            <div id="done" class="task-column">
+                <div class="heading">
+                    <div class="left">Done</div>
+                    <div class="right">Count</div>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- modal -->
+        <div class="modal add-new-task">
+            <div class="bg"></div>
+            <div class="center">
+                <input type="text"  placeholder="Task Title">
+                <textarea placeholder="Task Description"></textarea>
+                <button id="add-new-task">Add Task</button>
+            </div>
+        </div>
+    </main>
+    <!-- main ends here -->
+
+
+
+    <script src="script.js" defer></script>
+</body>
+</html>
